@@ -1,0 +1,31 @@
+$cor-fundo: #f4f6f8;
+$cor-texto: #1e293b;
+$cor-destaque: #0f766e;
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: linear-gradient(135deg, $cor-fundo 0%, #e2e8f0 100%);
+  color: $cor-texto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+  padding: 2rem;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 900px;
+
+  h1 {
+    color: $cor-destaque;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    line-height: 1.6;
+  }
+}
